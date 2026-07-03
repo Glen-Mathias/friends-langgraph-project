@@ -1,0 +1,10 @@
+langchain-google-genai
+langgraph
+langchain-core
+langsmith
+pydantic
+fastapi
+uvicorn
+jinja2
+python-dotenv
+
